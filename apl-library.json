@@ -1,0 +1,18 @@
+{
+  "name": "pudb",
+  "version": "1.0.0",
+  "title": "مكتبة pudb للغة APL",
+  "description": "مصحح أخطاء بواجهة طرفية. كلمات عربية للغة APL تلف حزمة pudb.",
+  "entry": "pudb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pudb"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pudb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pudb"
+}

@@ -1,0 +1,304 @@
+# مكتبة pudb للغة APL
+
+مصحح أخطاء بواجهة طرفية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pudb`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل pudb
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد pudb
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `pudb`، فلازم تكون متسطبة:
+
+```
+pip install pudb
+```
+
+## الكلمات اللي بتضيفها
+
+**274 عنصراً عربياً** (الدوال: 232، الثوابت: 42).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بودب_بم` | `pudb.pm` | دالة |
+| `بودب_بودب_شورتكوتس` | `pudb.PudbShortcuts` | دالة |
+| `بودب_بوست_مورتيم` | `pudb.post_mortem` | دالة |
+| `بودب_ثيم_باليت_ينتري` | `pudb.theme.PaletteEntry` | دالة |
+| `بودب_ثيم_باليت_ينتري_هاندل_256_كولورس` | `pudb.theme.PaletteEntry.handle_256_colors` | دالة |
+| `بودب_ثيم_جلب_باليت` | `pudb.theme.get_palette` | دالة |
+| `بودب_ثيم_ضبط_ستيل` | `pudb.theme.set_style` | دالة |
+| `بودب_ثيميس_وتيلس_أضف_سيتينج` | `pudb.themes.utils.add_setting` | دالة |
+| `بودب_ثيميس_وتيلس_ريسيت_ينهيريتانك_وفيريديس` | `pudb.themes.utils.reset_inheritance_overrides` | دالة |
+| `بودب_ثيميس_وتيلس_لينك` | `pudb.themes.utils.link` | دالة |
+| `بودب_ديبوجير_بيك_مودول` | `pudb.debugger.pick_module` | دالة |
+| `بودب_ديبوجير_ثريدساف_ثابت_حجم_راو_سكرين` | `pudb.debugger.ThreadsafeFixedSizeRawScreen` | دالة |
+| `بودب_ديبوجير_ثريدساف_ثابت_حجم_راو_سكرين_جلب_كولس_روس` | `pudb.debugger.ThreadsafeFixedSizeRawScreen.get_cols_rows` | دالة |
+| `بودب_ديبوجير_ثريدساف_راو_سكرين` | `pudb.debugger.ThreadsafeRawScreen` | دالة |
+| `بودب_ديبوجير_ثريدساف_سكرين_ميكسين` | `pudb.debugger.ThreadsafeScreenMixin` | دالة |
+| `بودب_ديبوجير_ثريدساف_سكرين_ميكسين_سيجنال_ريستور` | `pudb.debugger.ThreadsafeScreenMixin.signal_restore` | دالة |
+| `بودب_ديبوجير_ثريدساف_سكرين_ميكسين_سيجنال_ينيت` | `pudb.debugger.ThreadsafeScreenMixin.signal_init` | دالة |
+| `بودب_ديبوجير_ثريدساف_كورسيس_سكرين` | `pudb.debugger.ThreadsafeCursesScreen` | دالة |
+| `بودب_ديبوجير_ديبوجير` | `pudb.debugger.Debugger` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI` | `pudb.debugger.DebuggerUI` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_أضف_كمدلين_كونتينت` | `pudb.debugger.DebuggerUI.add_cmdline_content` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_استدعاء_ويث_وي` | `pudb.debugger.DebuggerUI.call_with_ui` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ترانسلات_وي_ستاك_فهرس` | `pudb.debugger.DebuggerUI.translate_ui_stack_index` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_حدّث_بريكبوينتس` | `pudb.debugger.DebuggerUI.update_breakpoints` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_حدّث_ستاك` | `pudb.debugger.DebuggerUI.update_stack` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_حدّث_فار_عرض` | `pudb.debugger.DebuggerUI.update_var_view` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_حدّث_كمدلين_وين` | `pudb.debugger.DebuggerUI.update_cmdline_win` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ديالوج` | `pudb.debugger.DebuggerUI.dialog` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ريسيت_كمدلين_حجم` | `pudb.debugger.DebuggerUI.reset_cmdline_size` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_سيتوب_باليت` | `pudb.debugger.DebuggerUI.setup_palette` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_شغّل_يديت_إعداد` | `pudb.debugger.DebuggerUI.run_edit_config` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_شو_استثناء_ديالوج` | `pudb.debugger.DebuggerUI.show_exception_dialog` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_شو_سطر` | `pudb.debugger.DebuggerUI.show_line` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_شو_ينتيرنال_يكسك_دلج` | `pudb.debugger.DebuggerUI.show_internal_exc_dlg` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ضبط_ساورك_كود_بروفيدير` | `pudb.debugger.DebuggerUI.set_source_code_provider` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ضبط_كمدلين_حالة` | `pudb.debugger.DebuggerUI.set_cmdline_state` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ضبط_كمدلين_حجم` | `pudb.debugger.DebuggerUI.set_cmdline_size` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ضبط_كورينت_سطر` | `pudb.debugger.DebuggerUI.set_current_line` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ميساج` | `pudb.debugger.DebuggerUI.message` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_يفينت_لوب` | `pudb.debugger.DebuggerUI.event_loop` | دالة |
+| `بودب_ديبوجير_ديبوجير_UI_ينتيراكتيون` | `pudb.debugger.DebuggerUI.interaction` | دالة |
+| `بودب_ديبوجير_ديبوجير_افتح_ملف_إلى_يديت` | `pudb.debugger.Debugger.open_file_to_edit` | دالة |
+| `بودب_ديبوجير_ديبوجير_جلب_ستاك_سيتواتيون_يد` | `pudb.debugger.Debugger.get_stack_situation_id` | دالة |
+| `بودب_ديبوجير_ديبوجير_جلب_شورتينيد_ستاك` | `pudb.debugger.Debugger.get_shortened_stack` | دالة |
+| `بودب_ديبوجير_ديبوجير_دو_امسح` | `pudb.debugger.Debugger.do_clear` | دالة |
+| `بودب_ديبوجير_ديبوجير_رونستاتيمينت` | `pudb.debugger.Debugger.runstatement` | دالة |
+| `بودب_ديبوجير_ديبوجير_رونكال` | `pudb.debugger.Debugger.runcall` | دالة |
+| `بودب_ديبوجير_ديبوجير_رونيفال` | `pudb.debugger.Debugger.runeval` | دالة |
+| `بودب_ديبوجير_ديبوجير_ريستارت` | `pudb.debugger.Debugger.restart` | دالة |
+| `بودب_ديبوجير_ديبوجير_ساف_بريكبوينتس` | `pudb.debugger.Debugger.save_breakpoints` | دالة |
+| `بودب_ديبوجير_ديبوجير_سيتوب_حالة` | `pudb.debugger.Debugger.setup_state` | دالة |
+| `بودب_ديبوجير_ديبوجير_ضبط_تراك` | `pudb.debugger.Debugger.set_trace` | دالة |
+| `بودب_ديبوجير_ديبوجير_ضبط_جومب` | `pudb.debugger.Debugger.set_jump` | دالة |
+| `بودب_ديبوجير_ديبوجير_ضبط_فرام_فهرس` | `pudb.debugger.Debugger.set_frame_index` | دالة |
+| `بودب_ديبوجير_ديبوجير_موف_دون_فرام` | `pudb.debugger.Debugger.move_down_frame` | دالة |
+| `بودب_ديبوجير_ديبوجير_موف_وب_فرام` | `pudb.debugger.Debugger.move_up_frame` | دالة |
+| `بودب_ديبوجير_ديبوجير_وسير_استثناء` | `pudb.debugger.Debugger.user_exception` | دالة |
+| `بودب_ديبوجير_ديبوجير_وسير_استدعاء` | `pudb.debugger.Debugger.user_call` | دالة |
+| `بودب_ديبوجير_ديبوجير_وسير_ريتورن` | `pudb.debugger.Debugger.user_return` | دالة |
+| `بودب_ديبوجير_ديبوجير_وسير_سطر` | `pudb.debugger.Debugger.user_line` | دالة |
+| `بودب_ديبوجير_ديبوجير_ينتير_بوست_مورتيم` | `pudb.debugger.Debugger.enter_post_mortem` | دالة |
+| `بودب_ديبوجير_ديبوجير_ينتيراكتيون` | `pudb.debugger.Debugger.interaction` | دالة |
+| `بودب_ديبوجير_ديريكت_ساورك_كود_بروفيدير` | `pudb.debugger.DirectSourceCodeProvider` | دالة |
+| `بودب_ديبوجير_ديريكت_ساورك_كود_بروفيدير_امسح_ذاكرة_مؤقتة` | `pudb.debugger.DirectSourceCodeProvider.clear_cache` | دالة |
+| `بودب_ديبوجير_ديريكت_ساورك_كود_بروفيدير_جلب_أسطر` | `pudb.debugger.DirectSourceCodeProvider.get_lines` | دالة |
+| `بودب_ديبوجير_ديريكت_ساورك_كود_بروفيدير_جلب_ساورك_يدينتيفير` | `pudb.debugger.DirectSourceCodeProvider.get_source_identifier` | دالة |
+| `بودب_ديبوجير_ديريكت_ساورك_كود_بروفيدير_يدينتيفير` | `pudb.debugger.DirectSourceCodeProvider.identifier` | دالة |
+| `بودب_ديبوجير_ساورك_كود_بروفيدير` | `pudb.debugger.SourceCodeProvider` | دالة |
+| `بودب_ديبوجير_ساورك_كود_بروفيدير_امسح_ذاكرة_مؤقتة` | `pudb.debugger.SourceCodeProvider.clear_cache` | دالة |
+| `بودب_ديبوجير_ساورك_كود_بروفيدير_جلب_أسطر` | `pudb.debugger.SourceCodeProvider.get_lines` | دالة |
+| `بودب_ديبوجير_ساورك_كود_بروفيدير_جلب_ساورك_يدينتيفير` | `pudb.debugger.SourceCodeProvider.get_source_identifier` | دالة |
+| `بودب_ديبوجير_ساورك_كود_بروفيدير_يدينتيفير` | `pudb.debugger.SourceCodeProvider.identifier` | دالة |
+| `بودب_ديبوجير_ستوبيد_سكرين` | `pudb.debugger.StoppedScreen` | دالة |
+| `بودب_ديبوجير_ستوبيد_سكرين_بريس_مفتاح_إلى_ريتورن` | `pudb.debugger.StoppedScreen.press_key_to_return` | دالة |
+| `بودب_ديبوجير_عند_بوتون_يفينت_لوب_نتيجة_سيتير` | `pudb.debugger.OnButtonEventLoopResultSetter` | دالة |
+| `بودب_ديبوجير_ملف_ساورك_كود_بروفيدير` | `pudb.debugger.FileSourceCodeProvider` | دالة |
+| `بودب_ديبوجير_ملف_ساورك_كود_بروفيدير_امسح_ذاكرة_مؤقتة` | `pudb.debugger.FileSourceCodeProvider.clear_cache` | دالة |
+| `بودب_ديبوجير_ملف_ساورك_كود_بروفيدير_جلب_أسطر` | `pudb.debugger.FileSourceCodeProvider.get_lines` | دالة |
+| `بودب_ديبوجير_ملف_ساورك_كود_بروفيدير_جلب_ساورك_يدينتيفير` | `pudb.debugger.FileSourceCodeProvider.get_source_identifier` | دالة |
+| `بودب_ديبوجير_ملف_ساورك_كود_بروفيدير_يدينتيفير` | `pudb.debugger.FileSourceCodeProvider.identifier` | دالة |
+| `بودب_ديبوجير_منطقي_فقط` | `pudb.debugger.bool_only` | دالة |
+| `بودب_ديبوجير_مود_يكسيستس` | `pudb.debugger.mod_exists` | دالة |
+| `بودب_ديبوجير_نتيجة_سيتينج_يفينت_هاندلير` | `pudb.debugger.ResultSettingEventHandler` | دالة |
+| `بودب_ديبوجير_نول_ساورك_كود_بروفيدير` | `pudb.debugger.NullSourceCodeProvider` | دالة |
+| `بودب_ديبوجير_نول_ساورك_كود_بروفيدير_امسح_ذاكرة_مؤقتة` | `pudb.debugger.NullSourceCodeProvider.clear_cache` | دالة |
+| `بودب_ديبوجير_نول_ساورك_كود_بروفيدير_جلب_أسطر` | `pudb.debugger.NullSourceCodeProvider.get_lines` | دالة |
+| `بودب_ديبوجير_نول_ساورك_كود_بروفيدير_جلب_ساورك_يدينتيفير` | `pudb.debugger.NullSourceCodeProvider.get_source_identifier` | دالة |
+| `بودب_ديبوجير_نول_ساورك_كود_بروفيدير_يدينتيفير` | `pudb.debugger.NullSourceCodeProvider.identifier` | دالة |
+| `بودب_رونستاتيمينت` | `pudb.runstatement` | دالة |
+| `بودب_رونسكريبت` | `pudb.runscript` | دالة |
+| `بودب_رونكال` | `pudb.runcall` | دالة |
+| `بودب_رونمودول` | `pudb.runmodule` | دالة |
+| `بودب_رونيفال` | `pudb.runeval` | دالة |
+| `بودب_ريموت_بوست_مورتيم` | `pudb.remote.post_mortem` | دالة |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس` | `pudb.remote.TelnetCharacters` | دالة |
+| `بودب_ريموت_ديبوج_ريموت_عند_سينجل_رانك` | `pudb.remote.debug_remote_on_single_rank` | دالة |
+| `بودب_ريموت_ديبوجير` | `pudb.remote.debugger` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير` | `pudb.remote.RemoteDebugger` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_أغلق_ريموت_سيسيون` | `pudb.remote.RemoteDebugger.close_remote_session` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_جلب_اعكس_سوكيت_كلينت` | `pudb.remote.RemoteDebugger.get_reverse_socket_client` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_جلب_افيل_بورت` | `pudb.remote.RemoteDebugger.get_avail_port` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_جلب_سوكيت_كلينت` | `pudb.remote.RemoteDebugger.get_socket_client` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_جلب_كلينت` | `pudb.remote.RemoteDebugger.get_client` | دالة |
+| `بودب_ريموت_ريموت_ديبوجير_سي` | `pudb.remote.RemoteDebugger.say` | دالة |
+| `بودب_ريموت_ضبط_تراك` | `pudb.remote.set_trace` | دالة |
+| `بودب_ساورك_عرض_ارجومينت_بارسير` | `pudb.source_view.ArgumentParser` | دالة |
+| `بودب_ساورك_عرض_ارجومينت_بارسير_بارس_توكين` | `pudb.source_view.ArgumentParser.parse_token` | دالة |
+| `بودب_ساورك_عرض_بارس_حالة` | `pudb.source_view.ParseState` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر` | `pudb.source_view.SourceLine` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_روس` | `pudb.source_view.SourceLine.rows` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_ريندير` | `pudb.source_view.SourceLine.render` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_سيليكتابل` | `pudb.source_view.SourceLine.selectable` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_ضبط_بريكبوينت` | `pudb.source_view.SourceLine.set_breakpoint` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_ضبط_كورينت` | `pudb.source_view.SourceLine.set_current` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_ضبط_هيغليغت` | `pudb.source_view.SourceLine.set_highlight` | دالة |
+| `بودب_ساورك_عرض_ساورك_سطر_كيبريس` | `pudb.source_view.SourceLine.keypress` | دالة |
+| `بودب_ساورك_عرض_فورمات_ساورك` | `pudb.source_view.format_source` | دالة |
+| `بودب_ساورك_عرض_ورويد_فورماتير` | `pudb.source_view.UrwidFormatter` | دالة |
+| `بودب_ساورك_عرض_ورويد_فورماتير_أضف_سنيبيت` | `pudb.source_view.UrwidFormatter.add_snippet` | دالة |
+| `بودب_ساورك_عرض_ورويد_فورماتير_شيباوت_سطر` | `pudb.source_view.UrwidFormatter.shipout_line` | دالة |
+| `بودب_ساورك_عرض_ورويد_فورماتير_فورمات` | `pudb.source_view.UrwidFormatter.format` | دالة |
+| `بودب_سيتينجس_بارس_بريكبوينتس` | `pudb.settings.parse_breakpoints` | دالة |
+| `بودب_سيتينجس_جلب_بريكبوينتس_ملف_اسم` | `pudb.settings.get_breakpoints_file_name` | دالة |
+| `بودب_سيتينجس_جلب_ساف_إعداد_مسار` | `pudb.settings.get_save_config_path` | دالة |
+| `بودب_سيتينجس_حمّل_إعداد` | `pudb.settings.load_config` | دالة |
+| `بودب_سيتينجس_حمّل_بريكبوينتس` | `pudb.settings.load_breakpoints` | دالة |
+| `بودب_سيتينجس_ساف_إعداد` | `pudb.settings.save_config` | دالة |
+| `بودب_سيتينجس_ساف_بريكبوينتس` | `pudb.settings.save_breakpoints` | دالة |
+| `بودب_سيتينجس_كونف_قاموس` | `pudb.settings.ConfDict` | دالة |
+| `بودب_سيتينجس_يديت_إعداد` | `pudb.settings.edit_config` | دالة |
+| `بودب_شغّل_جلب_ارجبارس_بارسير` | `pudb.run.get_argparse_parser` | دالة |
+| `بودب_شغّل_مين` | `pudb.run.main` | دالة |
+| `بودب_شيل_جلب_بتبيثون_هيستوري_ملف` | `pudb.shell.get_ptpython_history_file` | دالة |
+| `بودب_شيل_شغّل_بتبيثون_شيل` | `pudb.shell.run_ptpython_shell` | دالة |
+| `بودب_شيل_شغّل_بتيبيثون_شيل` | `pudb.shell.run_ptipython_shell` | دالة |
+| `بودب_شيل_شغّل_بيثون_شيل` | `pudb.shell.run_bpython_shell` | دالة |
+| `بودب_شيل_شغّل_كلاسيك_شيل` | `pudb.shell.run_classic_shell` | دالة |
+| `بودب_شيل_شغّل_يبيثون_شيل` | `pudb.shell.run_ipython_shell` | دالة |
+| `بودب_شيل_شغّل_يبيثون_شيل_ف_10` | `pudb.shell.run_ipython_shell_v10` | دالة |
+| `بودب_شيل_شغّل_يبيثون_شيل_ف_11` | `pudb.shell.run_ipython_shell_v11` | دالة |
+| `بودب_شيل_شغّل_يبيثون_كيرنيل` | `pudb.shell.run_ipython_kernel` | دالة |
+| `بودب_شيل_ضبط_بروباجاتينج_قاموس` | `pudb.shell.SetPropagatingDict` | دالة |
+| `بودب_شيل_هاف_يبيثون` | `pudb.shell.have_ipython` | دالة |
+| `بودب_شيل_يبيثون_فيرسيون` | `pudb.shell.ipython_version` | دالة |
+| `بودب_ضبط_تراك` | `pudb.set_trace` | دالة |
+| `بودب_ضبط_ينتيروبت_هاندلير` | `pudb.set_interrupt_handler` | دالة |
+| `بودب_فار_عرض_افتراضي_سترينجيفير` | `pudb.var_view.default_stringifier` | دالة |
+| `بودب_فار_عرض_باسيك_قيمة_والكير` | `pudb.var_view.BasicValueWalker` | دالة |
+| `بودب_فار_عرض_باسيك_قيمة_والكير_أضف_عنصر` | `pudb.var_view.BasicValueWalker.add_item` | دالة |
+| `بودب_فار_عرض_بودب_تسلسل` | `pudb.var_view.PudbSequence` | دالة |
+| `بودب_فار_عرض_بودب_تسلسل_طول` | `pudb.var_view.PudbSequence.length` | دالة |
+| `بودب_فار_عرض_بودب_تسلسل_ينتريس` | `pudb.var_view.PudbSequence.entries` | دالة |
+| `بودب_فار_عرض_بودب_كوليكتيون` | `pudb.var_view.PudbCollection` | دالة |
+| `بودب_فار_عرض_بودب_كوليكتيون_طول` | `pudb.var_view.PudbCollection.length` | دالة |
+| `بودب_فار_عرض_بودب_كوليكتيون_ينتريس` | `pudb.var_view.PudbCollection.entries` | دالة |
+| `بودب_فار_عرض_بودب_مابينج` | `pudb.var_view.PudbMapping` | دالة |
+| `بودب_فار_عرض_بودب_مابينج_طول` | `pudb.var_view.PudbMapping.length` | دالة |
+| `بودب_فار_عرض_بودب_مابينج_ينتريس` | `pudb.var_view.PudbMapping.entries` | دالة |
+| `بودب_فار_عرض_توب_اند_مين_فاريابل_والكير` | `pudb.var_view.TopAndMainVariableWalker` | دالة |
+| `بودب_فار_عرض_توب_اند_مين_فاريابل_والكير_أضف_عنصر` | `pudb.var_view.TopAndMainVariableWalker.add_item` | دالة |
+| `بودب_فار_عرض_جلب_سترينجيفير` | `pudb.var_view.get_stringifier` | دالة |
+| `بودب_فار_عرض_جلب_نص_ساف_أنواع` | `pudb.var_view.get_str_safe_types` | دالة |
+| `بودب_فار_عرض_خطأ_سترينجيفير` | `pudb.var_view.error_stringifier` | دالة |
+| `بودب_فار_عرض_فاريابل_ويدجيت` | `pudb.var_view.VariableWidget` | دالة |
+| `بودب_فار_عرض_فاريابل_ويدجيت_روس` | `pudb.var_view.VariableWidget.rows` | دالة |
+| `بودب_فار_عرض_فاريابل_ويدجيت_ريندير` | `pudb.var_view.VariableWidget.render` | دالة |
+| `بودب_فار_عرض_فاريابل_ويدجيت_سيليكتابل` | `pudb.var_view.VariableWidget.selectable` | دالة |
+| `بودب_فار_عرض_فاريابل_ويدجيت_كيبريس` | `pudb.var_view.VariableWidget.keypress` | دالة |
+| `بودب_فار_عرض_فرام_فار_معلومات` | `pudb.var_view.FrameVarInfo` | دالة |
+| `بودب_فار_عرض_فرام_فار_معلومات_جلب_ينسبيكت_معلومات` | `pudb.var_view.FrameVarInfo.get_inspect_info` | دالة |
+| `بودب_فار_عرض_فرام_فار_معلومات_كيبير` | `pudb.var_view.FrameVarInfoKeeper` | دالة |
+| `بودب_فار_عرض_فرام_فار_معلومات_كيبير_جلب_فرام_فار_معلومات` | `pudb.var_view.FrameVarInfoKeeper.get_frame_var_info` | دالة |
+| `بودب_فار_عرض_قيمة_والكير` | `pudb.var_view.ValueWalker` | دالة |
+| `بودب_فار_عرض_قيمة_والكير_أضف_عنصر` | `pudb.var_view.ValueWalker.add_item` | دالة |
+| `بودب_فار_عرض_قيمة_والكير_أضف_كونتينواتيون_عنصر` | `pudb.var_view.ValueWalker.add_continuation_item` | دالة |
+| `بودب_فار_عرض_قيمة_والكير_والك_اتريبوتيس` | `pudb.var_view.ValueWalker.walk_attributes` | دالة |
+| `بودب_فار_عرض_قيمة_والكير_والك_قيمة` | `pudb.var_view.ValueWalker.walk_value` | دالة |
+| `بودب_فار_عرض_قيمة_والكير_والك_كونتينير` | `pudb.var_view.ValueWalker.walk_container` | دالة |
+| `بودب_فار_عرض_ماك_فار_عرض` | `pudb.var_view.make_var_view` | دالة |
+| `بودب_فار_عرض_نوع_سترينجيفير` | `pudb.var_view.type_stringifier` | دالة |
+| `بودب_فار_عرض_واتش_قيمة_والكير` | `pudb.var_view.WatchValueWalker` | دالة |
+| `بودب_فار_عرض_واتش_قيمة_والكير_أضف_عنصر` | `pudb.var_view.WatchValueWalker.add_item` | دالة |
+| `بودب_فار_عرض_واتش_يفال_خطأ` | `pudb.var_view.WatchEvalError` | دالة |
+| `بودب_فار_عرض_واتش_يكسبريسيون` | `pudb.var_view.WatchExpression` | دالة |
+| `بودب_فار_عرض_يد_سترينجيفير` | `pudb.var_view.id_stringifier` | دالة |
+| `بودب_فار_عرض_ينسبيكت_معلومات` | `pudb.var_view.InspectInfo` | دالة |
+| `بودب_فوركيد_ضبط_تراك` | `pudb.forked.set_trace` | دالة |
+| `بودب_لوليفيل_تيرمينال_ور_تدفق_هاندلير` | `pudb.lowlevel.TerminalOrStreamHandler` | دالة |
+| `بودب_لوليفيل_تيرمينال_ور_تدفق_هاندلير_يميت` | `pudb.lowlevel.TerminalOrStreamHandler.emit` | دالة |
+| `بودب_لوليفيل_جلب_بريكبوينت_ينفاليد_ريسون` | `pudb.lowlevel.get_breakpoint_invalid_reason` | دالة |
+| `بودب_لوليفيل_جلب_يكسيكوتابل_أسطر_فور_كوديس_ريكورسيف` | `pudb.lowlevel.get_executable_lines_for_codes_recursive` | دالة |
+| `بودب_لوليفيل_جلب_يكسيكوتابل_أسطر_فور_ملف` | `pudb.lowlevel.get_executable_lines_for_file` | دالة |
+| `بودب_لوليفيل_جيتلوجفيل` | `pudb.lowlevel.getlogfile` | دالة |
+| `بودب_لوليفيل_جينيرات_يكسيكوتابل_أسطر_فور_كود` | `pudb.lowlevel.generate_executable_lines_for_code` | دالة |
+| `بودب_لوليفيل_ديتيكت_ينكودينج` | `pudb.lowlevel.detect_encoding` | دالة |
+| `بودب_لوليفيل_ديكود_أسطر` | `pudb.lowlevel.decode_lines` | دالة |
+| `بودب_لوليفيل_سيتلوجفيل` | `pudb.lowlevel.setlogfile` | دالة |
+| `بودب_لوليفيل_كونسول_سينجل_مفتاح_ريدير` | `pudb.lowlevel.ConsoleSingleKeyReader` | دالة |
+| `بودب_لوليفيل_كونسول_سينجل_مفتاح_ريدير_جلب_سينجل_مفتاح` | `pudb.lowlevel.ConsoleSingleKeyReader.get_single_key` | دالة |
+| `بودب_لوليفيل_لوكوب_مودول` | `pudb.lowlevel.lookup_module` | دالة |
+| `بودب_لوليفيل_مفتاح_اقرأ_يمبل` | `pudb.lowlevel.KeyReadImpl` | دالة |
+| `بودب_وي_تولس_بريكبوينت_فرام` | `pudb.ui_tools.BreakpointFrame` | دالة |
+| `بودب_وي_تولس_بريكبوينت_فرام_روس` | `pudb.ui_tools.BreakpointFrame.rows` | دالة |
+| `بودب_وي_تولس_بريكبوينت_فرام_ريندير` | `pudb.ui_tools.BreakpointFrame.render` | دالة |
+| `بودب_وي_تولس_بريكبوينت_فرام_سيليكتابل` | `pudb.ui_tools.BreakpointFrame.selectable` | دالة |
+| `بودب_وي_تولس_بريكبوينت_فرام_كيبريس` | `pudb.ui_tools.BreakpointFrame.keypress` | دالة |
+| `بودب_وي_تولس_جد_ويدجيت_ين_كونتينير` | `pudb.ui_tools.find_widget_in_container` | دالة |
+| `بودب_وي_تولس_ستاك_فرام` | `pudb.ui_tools.StackFrame` | دالة |
+| `بودب_وي_تولس_ستاك_فرام_روس` | `pudb.ui_tools.StackFrame.rows` | دالة |
+| `بودب_وي_تولس_ستاك_فرام_ريندير` | `pudb.ui_tools.StackFrame.render` | دالة |
+| `بودب_وي_تولس_ستاك_فرام_سيليكتابل` | `pudb.ui_tools.StackFrame.selectable` | دالة |
+| `بودب_وي_تولس_ستاك_فرام_كيبريس` | `pudb.ui_tools.StackFrame.keypress` | دالة |
+| `بودب_وي_تولس_سيجنال_وراب` | `pudb.ui_tools.SignalWrap` | دالة |
+| `بودب_وي_تولس_سيجنال_وراب_كيبريس` | `pudb.ui_tools.SignalWrap.keypress` | دالة |
+| `بودب_وي_تولس_سيجنال_وراب_ليستين` | `pudb.ui_tools.SignalWrap.listen` | دالة |
+| `بودب_وي_تولس_سيرتش_بوكس` | `pudb.ui_tools.SearchBox` | دالة |
+| `بودب_وي_تولس_سيرتش_بوكس_كيبريس` | `pudb.ui_tools.SearchBox.keypress` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير` | `pudb.ui_tools.SearchController` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير_افتح_سيرتش_وي` | `pudb.ui_tools.SearchController.open_search_ui` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير_بيرفورم_سيرتش` | `pudb.ui_tools.SearchController.perform_search` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير_كانسيل_سيرتش` | `pudb.ui_tools.SearchController.cancel_search` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير_كانسيل_هيغليغت` | `pudb.ui_tools.SearchController.cancel_highlight` | دالة |
+| `بودب_وي_تولس_سيرتش_كونترولير_هيد_سيرتش_وي` | `pudb.ui_tools.SearchController.hide_search_ui` | دالة |
+| `بودب_وي_تولس_سيليكتابل_نص` | `pudb.ui_tools.SelectableText` | دالة |
+| `بودب_وي_تولس_سيليكتابل_نص_سيليكتابل` | `pudb.ui_tools.SelectableText.selectable` | دالة |
+| `بودب_وي_تولس_سيليكتابل_نص_كيبريس` | `pudb.ui_tools.SelectableText.keypress` | دالة |
+| `بودب_وي_تولس_فوكوس_ويدجيت_ين_كونتينير` | `pudb.ui_tools.focus_widget_in_container` | دالة |
+| `بودب_وي_تولس_لابيليد_قيمة` | `pudb.ui_tools.labelled_value` | دالة |
+| `بودب_وي_تولس_ماك_كانفاس` | `pudb.ui_tools.make_canvas` | دالة |
+| `بودب_وي_تولس_ماك_هوتكي_ماركوب` | `pudb.ui_tools.make_hotkey_markup` | دالة |
+| `بودب_وي_تولس_نص_ويدث` | `pudb.ui_tools.text_width` | دالة |
+| `بودب_وي_تولس_ينكود_ليك_ورويد` | `pudb.ui_tools.encode_like_urwid` | دالة |
+| `بودب_TYPE_تشيكينج` | `pudb.TYPE_CHECKING` | ثابت |
+| `بودب_افتراضي_سيجنال` | `pudb.DEFAULT_SIGNAL` | ثابت |
+| `بودب_ديبوجير_HELP_MAIN` | `pudb.debugger.HELP_MAIN` | ثابت |
+| `بودب_ديبوجير_HELP_SIDE` | `pudb.debugger.HELP_SIDE` | ثابت |
+| `بودب_ديبوجير_HELP_ليسينس` | `pudb.debugger.HELP_LICENSE` | ثابت |
+| `بودب_ديبوجير_HELP_هيدير` | `pudb.debugger.HELP_HEADER` | ثابت |
+| `بودب_ديبوجير_TYPE_تشيكينج` | `pudb.debugger.TYPE_CHECKING` | ثابت |
+| `بودب_ريموت_CONN_ريفوسيد` | `pudb.remote.CONN_REFUSED` | ثابت |
+| `بودب_ريموت_NO_افيلابل_PORT` | `pudb.remote.NO_AVAILABLE_PORT` | ثابت |
+| `بودب_ريموت_PUDB_RDB_HOST` | `pudb.remote.PUDB_RDB_HOST` | ثابت |
+| `بودب_ريموت_PUDB_RDB_PORT` | `pudb.remote.PUDB_RDB_PORT` | ثابت |
+| `بودب_ريموت_PUDB_RDB_اعكس` | `pudb.remote.PUDB_RDB_REVERSE` | ثابت |
+| `بودب_ريموت_TYPE_تشيكينج` | `pudb.remote.TYPE_CHECKING` | ثابت |
+| `بودب_ريموت_بانير` | `pudb.remote.BANNER` | ثابت |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس_DO` | `pudb.remote.TelnetCharacters.DO` | ثابت |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس_ECHO` | `pudb.remote.TelnetCharacters.ECHO` | ثابت |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس_IAC` | `pudb.remote.TelnetCharacters.IAC` | ثابت |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس_SGA` | `pudb.remote.TelnetCharacters.SGA` | ثابت |
+| `بودب_ريموت_تيلنيت_تشاراكتيرس_WILL` | `pudb.remote.TelnetCharacters.WILL` | ثابت |
+| `بودب_ريموت_سيسيون_ENDED` | `pudb.remote.SESSION_ENDED` | ثابت |
+| `بودب_ريموت_سيسيون_ستارتيد` | `pudb.remote.SESSION_STARTED` | ثابت |
+| `بودب_ساورك_عرض_TYPE_تشيكينج` | `pudb.source_view.TYPE_CHECKING` | ثابت |
+| `بودب_ساورك_عرض_تابستوب` | `pudb.source_view.TABSTOP` | ثابت |
+| `بودب_سيتينجس_CONF_FILE_NAME` | `pudb.settings.CONF_FILE_NAME` | ثابت |
+| `بودب_سيتينجس_CONF_سيكتيون` | `pudb.settings.CONF_SECTION` | ثابت |
+| `بودب_سيتينجس_SAVED_بريكبوينتس_FILE_NAME` | `pudb.settings.SAVED_BREAKPOINTS_FILE_NAME` | ثابت |
+| `بودب_سيتينجس_TYPE_تشيكينج` | `pudb.settings.TYPE_CHECKING` | ثابت |
+| `بودب_سيتينجس_XDG_CONF_ريساورك` | `pudb.settings.XDG_CONF_RESOURCE` | ثابت |
+| `بودب_سيتينجس_XDG_إعداد_HOME` | `pudb.settings.XDG_CONFIG_HOME` | ثابت |
+| `بودب_سيتينجس_بريكبوينتس_FILE_NAME` | `pudb.settings.BREAKPOINTS_FILE_NAME` | ثابت |
+| `بودب_شيل_HAVE_بتبيثون` | `pudb.shell.HAVE_PTPYTHON` | ثابت |
+| `بودب_شيل_HAVE_بتيبيثون` | `pudb.shell.HAVE_PTIPYTHON` | ثابت |
+| `بودب_شيل_HAVE_بيثون` | `pudb.shell.HAVE_BPYTHON` | ثابت |
+| `بودب_شيل_TYPE_تشيكينج` | `pudb.shell.TYPE_CHECKING` | ثابت |
+| `بودب_فار_عرض_HAVE_NUMPY` | `pudb.var_view.HAVE_NUMPY` | ثابت |
+| `بودب_فار_عرض_TYPE_تشيكينج` | `pudb.var_view.TYPE_CHECKING` | ثابت |
+| `بودب_فار_عرض_فاريابل_ويدجيت_بريفيكس` | `pudb.var_view.VariableWidget.PREFIX` | ثابت |
+| `بودب_فار_عرض_قيمة_والكير_EMPTY_LABEL` | `pudb.var_view.ValueWalker.EMPTY_LABEL` | ثابت |
+| `بودب_فار_عرض_قيمة_والكير_كونتينواتيون_LABEL` | `pudb.var_view.ValueWalker.CONTINUATION_LABEL` | ثابت |
+| `بودب_فيرسيون` | `pudb.VERSION` | ثابت |
+| `بودب_لوليفيل_BOM_UTF8` | `pudb.lowlevel.BOM_UTF8` | ثابت |
+| `بودب_لوليفيل_TYPE_تشيكينج` | `pudb.lowlevel.TYPE_CHECKING` | ثابت |
